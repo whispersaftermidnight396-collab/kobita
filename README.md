@@ -156,6 +156,14 @@
                     </span>
                 </div>
 
+                <!-- কভার ফটো পরিবর্তন করার গোপন/সহজ বাটন -->
+                <label class="absolute top-4 right-4 bg-black/55 hover:bg-black/80 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-xl border border-white/15 cursor-pointer flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-camera text-amber-400"></i>
+                    <span>কভার বদলান</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="updateLocalImage(event, 'coverPhotoImg', 'saved_cover_photo')">
+                </label>
+            </div>
+
             <!-- প্রোফাইল ছবি, কবির নাম ও প্ল্যাটফর্ম পরিসংখ্যান -->
             <div class="px-4 sm:px-8 pb-7">
                 <div class="relative flex flex-col lg:flex-row lg:items-end justify-between -mt-16 sm:-mt-20 gap-6">
