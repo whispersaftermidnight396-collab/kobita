@@ -180,7 +180,7 @@
                                 class="w-full h-full object-cover object-top rounded-full bg-slate-900"
                             >
                             <!-- ব্লু ভেরিফায়েড ব্যাজ -->
-                            <span class="absolute bottom-1.5 right-1.5 w-8 h-8 bg-sky-500 text-white rounded-full flex items-center justify-center text-sm border-3 border-white dark:border-slate-900 shadow-md" title="ভেরিফায়েড অফিসিয়াল কবি">
+                            <span class="absolute bottom-1.5 right-1.5 w-8 h-8 bg-sky-500 text-white rounded-full flex items-center justify-center text-sm border-3 border-white dark:border-slate-900 shadow-md" title="ভেরিফায়েড অফিসিয়াল ">
                                 <i class="fa-solid fa-check"></i>
                             </span>
                             <!-- প্রোফাইল ছবি পরিবর্তনের বাটন -->
@@ -195,7 +195,7 @@
                         <div class="pb-1">
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <h1 class="text-2xl sm:text-4xl font-bold font-serif text-stone-900 dark:text-white">
-                                    এখানে কবির নাম বসাও
+                                    মজনু মিয়া
                                 </h1>
                                 <span class="px-3 py-1 text-xs font-bold rounded-full bg-amber-100 text-amber-900 dark:bg-amber-500/20 dark:text-amber-300 border border-amber-300/60 dark:border-amber-500/30 flex items-center gap-1.5">
                                     <i class="fa-solid fa-crown text-amber-600 dark:text-amber-400"></i> শীর্ষ কাব্যকার
